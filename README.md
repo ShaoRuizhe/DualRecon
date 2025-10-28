@@ -8,7 +8,7 @@ pytorch 0.4.1
 torchvision 0.2.1  
 
 ## Dataset
-download HTCD dataset
+download HTCD dataset from 
 https://pan.baidu.com/s/1ggtOPwfm_hxGbgk0OnO2xA?pwd=cir7 password: cir7
 
 ## Quick start
