@@ -9,7 +9,7 @@ torchvision 0.2.1
 
 ## Dataset
 download HTCD dataset
-
+https://pan.baidu.com/s/1ggtOPwfm_hxGbgk0OnO2xA?pwd=cir7 password: cir7
 
 ## Quick start
 ### download the pre-trained checkpoints
